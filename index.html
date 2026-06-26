@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zhao Wenxin - 个人主页</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- 导航栏 -->
+<nav class="navbar">
+    <div class="nav-logo">Wenxin</div>
+    <ul class="nav-links">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#about">关于我</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#interests">爱好</a></li>
+        <li><a href="#works">作品</a></li>
+        <li><a href="#contact">联系我</a></li>
+    </ul>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+
+<!-- 首页 -->
+<section id="home" class="hero">
+    <div class="hero-content fade-in">
+        <p class="hero-greeting">你好，我是</p>
+        <h1 class="hero-name">Zhao Wenxin</h1>
+        <p class="hero-tagline">在山野间寻找灵感，用镜头与文字记录世界的自由灵魂</p>
+        <div class="hero-scroll">
+            <a href="#about">探索更多 ↓</a>
+        </div>
+    </div>
+    <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+</section>
+
+<!-- 关于我 -->
+<section id="about" class="section">
+    <div class="container">
+        <h2 class="section-title">关于我</h2>
+        <div class="about-content">
+            <div class="about-avatar">
+                <div class="avatar-circle">
+                    <span>Z</span>
+                </div>
+            </div>
+            <div class="about-text">
+                <p>我是 <strong>Zhao Wenxin</strong>，一名自由职业者。</p>
+                <p>我相信生活是一场永不停歇的探索。攀岩让我学会在垂直的世界里寻找支点，游泳让我在水中找到平静，徒步则带我走进那些地图上容易被忽略的风景。</p>
+                <p>工作之余，我用镜头捕捉瞬间，用文字书写感受，用设计表达想法。如果你也热爱这丰富的世界，欢迎与我同行。</p>
+                <div class="about-tags">
+                    <span class="tag">🧗 攀岩爱好者</span>
+                    <span class="tag">🏊 游泳达人</span>
+                    <span class="tag">🥾 徒步旅行者</span>
+                    <span class="tag">🎬 视频剪辑师</span>
+                    <span class="tag">✍️ 写作者</span>
+                    <span class="tag">🎨 设计师</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 技能 -->
+<section id="skills" class="section section-alt">
+    <div class="container">
+        <h2 class="section-title">技能</h2>
+        <div class="skills-grid">
+            <div class="skill-card fade-in">
+                <div class="skill-icon">🎬</div>
+                <h3>视频剪辑</h3>
+                <p>用镜头语言讲故事，将碎片画面编织成动人的叙事</p>
+                <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon">✍️</div>
+                <h3>写作</h3>
+                <p>用文字捕捉灵感，在字里行间传递温度与力量</p>
+                <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon">🎨</div>
+                <h3>设计</h3>
+                <p>以美学为尺度，让每一个像素都承载意义</p>
+                <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 爱好 -->
+<section id="interests" class="section">
+    <div class="container">
+        <h2 class="section-title">爱好</h2>
+        <div class="interests-grid">
+            <div class="interest-card fade-in">
+                <div class="interest-bg" style="background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);">
+                    <span class="interest-emoji">🧗</span>
+                </div>
+                <div class="interest-info">
+                    <h3>攀岩</h3>
+                    <p>每一次向上的攀登，都是与自己的对话。在岩壁上，我学会了专注与信任。</p>
+                </div>
+            </div>
+            <div class="interest-card fade-in">
+                <div class="interest-bg" style="background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);">
+                    <span class="interest-emoji">🏊</span>
+                </div>
+                <div class="interest-info">
+                    <h3>游泳</h3>
+                    <p>在水中，世界变得安静。每一次划臂，都是对自由的重新定义。</p>
+                </div>
+            </div>
+            <div class="interest-card fade-in">
+                <div class="interest-bg" style="background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);">
+                    <span class="interest-emoji">🥾</span>
+                </div>
+                <div class="interest-info">
+                    <h3>徒步</h3>
+                    <p>脚步丈量大地，双眼收藏风景。最美的路，永远是下一条未曾走过的路。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 作品展示 -->
+<section id="works" class="section section-alt">
+    <div class="container">
+        <h2 class="section-title">作品展示</h2>
+        <p class="section-subtitle">持续创作中，敬请期待...</p>
+        <div class="works-grid">
+            <div class="work-card fade-in">
+                <div class="work-placeholder">🎬</div>
+                <h3>旅行纪录片</h3>
+                <p>用镜头记录每一段旅程</p>
+            </div>
+            <div class="work-card fade-in">
+                <div class="work-placeholder">✍️</div>
+                <h3>随笔集</h3>
+                <p>山野间拾得的文字碎片</p>
+            </div>
+            <div class="work-card fade-in">
+                <div class="work-placeholder">🎨</div>
+                <h3>视觉设计</h3>
+                <p>灵感来自自然的色彩</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 联系我 -->
+<section id="contact" class="section">
+    <div class="container">
+        <h2 class="section-title">联系我</h2>
+        <p class="section-subtitle">如果你也想探索这个丰富的世界，欢迎联系我 ✨</p>
+        <div class="contact-form fade-in">
+            <div class="form-group">
+                <label>你的名字</label>
+                <input type="text" placeholder="请输入你的名字">
+            </div>
+            <div class="form-group">
+                <label>邮箱</label>
+                <input type="email" placeholder="请输入你的邮箱">
+            </div>
+            <div class="form-group">
+                <label>留言</label>
+                <textarea rows="4" placeholder="想对我说些什么..."></textarea>
+            </div>
+            <button class="btn-submit" onclick="sendMessage()">发送消息 💌</button>
+        </div>
+    </div>
+</section>
+
+<!-- 页脚 -->
+<footer class="footer">
+    <p>© 2026 Zhao Wenxin · 用心生活，自由创作</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
